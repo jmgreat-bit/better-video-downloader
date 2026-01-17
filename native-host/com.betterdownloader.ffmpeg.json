@@ -1,0 +1,9 @@
+{
+    "name": "com.betterdownloader.ffmpeg",
+    "description": "FFmpeg Native Host for Better Video Downloader",
+    "path": "C:\\Users\\JGREAT\\vd down\\native-host\\ffmpeg_host.py",
+    "type": "stdio",
+    "allowed_origins": [
+        "chrome-extension://EXTENSION_ID_PLACEHOLDER/"
+    ]
+}

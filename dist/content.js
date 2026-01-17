@@ -1,0 +1,1 @@
+function r(){document.querySelectorAll("video").forEach(t=>{let e=t.currentSrc||t.src;if(e&&!e.startsWith("blob:")){const o={type:"VIDEO_DETECTED",video:{url:e,title:document.title,type:"mp4",tabId:0}};chrome.runtime.sendMessage(o)}})}r();const s=new MutationObserver(()=>{r()});s.observe(document.body,{childList:!0,subtree:!0});
